@@ -1,0 +1,8 @@
+[Unit]
+Description=fileops-linux scheduled operation
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/bin/fileops.py %h/Downloads --apply
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
